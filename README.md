@@ -206,7 +206,7 @@ The codes for every plot and table in the book are either in the src directory i
 
 - src/TestProblems in the repo for __SIAMFANL.jl__ has the test problems and case studies for the book. You do ```using SIAMFANL.TestProblems``` to get to them.
 
-- src/Examples in the repo for __SIAMFANL.jl__ has many examples that I use in the and for CI. You do ```using SIAMFANL.Examples``` to get to them.
+- src/Examples in the repo for __SIAMFANL.jl__ has many examples that I use in the book, notebook, and for CI. You do ```using SIAMFANL.Examples``` to get to them.
 
 ## fanote_init.jl
 
